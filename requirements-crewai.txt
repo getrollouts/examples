@@ -1,0 +1,6 @@
+# CrewAI (13_crewai.py), in its own virtualenv: crewai-tools pins e2b~=2.64 and e2b-code-interpreter~=2.6,
+# which conflicts with requirements.txt. Version 2.6 of the code interpreter also fails with that e2b
+# ('Sandbox' object has no attribute '_transport'), so upgrade it right after installing this file:
+#   pip install -r requirements-crewai.txt && pip install -U "e2b-code-interpreter>=2.11"
+crewai[anthropic]>=1.15
+crewai-tools[e2b]>=1.15

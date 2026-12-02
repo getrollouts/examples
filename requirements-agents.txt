@@ -4,3 +4,4 @@ langgraph>=1.2
 langchain-anthropic>=1.7
 deepagents>=0.7
 langchain-e2b>=0.0.7
+smolagents[e2b,litellm]>=1.26

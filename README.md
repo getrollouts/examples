@@ -17,7 +17,9 @@ export E2B_API_KEY=e2b_...                 # from the portal
 export E2B_DOMAIN=getrollouts.dev
 ```
 
-For the agent examples (05, 06) also install `requirements-agents.txt` and set `ANTHROPIC_API_KEY`.
+For the agent examples (05, 06, 12) also install `requirements-agents.txt` and set `ANTHROPIC_API_KEY`.
+CrewAI (13) needs its own virtualenv because `crewai-tools[e2b]` pins older E2B packages:
+`pip install -r requirements-crewai.txt && pip install -U "e2b-code-interpreter>=2.11"`.
 Without a model key they still check the sandbox part and skip the agent.
 
 ## Examples
@@ -35,6 +37,8 @@ Without a model key they still check the sandbox part and skip the agent.
 | [09_data_analysis.py](09_data_analysis.py) | Upload a CSV, analyse it with pandas in the sandbox, download chart and results |
 | [10_custom_template.py](10_custom_template.py) | Build a template with your packages once, then start ready sandboxes from it |
 | [11_run_repo_tests.py](11_run_repo_tests.py) | Clone a repository, install it and run its tests with live output |
+| [12_smolagents.py](12_smolagents.py) | Hugging Face smolagents with `executor_type="e2b"`: the agent's code runs in the sandbox |
+| [13_crewai.py](13_crewai.py) | CrewAI with the E2B sandbox tools for shell, Python and files |
 | [typescript/](typescript) | The same from TypeScript: code interpreter, commands, parallel sandboxes |
 
 Run any of them with `python 01_code_interpreter.py`. Trial accounts allow 5 sandboxes at a time, so
@@ -45,6 +49,9 @@ Run any of them with `python 01_code_interpreter.py`. Trial accounts allow 5 san
 - Sessions last up to 24 hours on paid accounts (1 hour on the trial). Set the length with `Sandbox.create(timeout=...)`
   or extend it with `sbx.set_timeout(...)`.
 - Paused sandboxes cost nothing and are kept for 30 days after the last pause.
+- Frameworks that use the official E2B SDK (LangChain Deep Agents, smolagents, CrewAI) work the same way: set
+  `E2B_DOMAIN=getrollouts.dev` and they create their sandboxes here. Use `e2b-code-interpreter` 2.11 or newer; older
+  versions fail with the current `e2b` package (`'Sandbox' object has no attribute '_transport'`).
 - Larger ready-made templates: `code-interpreter-8g` (2 vCPU, 8 GiB) and `code-interpreter-16g` (4 vCPU, 16 GiB).
 - Billing is per second while a sandbox runs, prepaid, with no monthly fee. See [pricing](https://getrollouts.dev/#pricing)
   and the [comparison with E2B](https://getrollouts.dev/vs-e2b).
