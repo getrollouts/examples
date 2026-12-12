@@ -1,0 +1,35 @@
+{"event": "start", "t": "12:33:50"}
+{"event": "sandbox", "run": "j2", "start_s": 0.54, "t": "12:33:51"}
+{"event": "sandbox", "run": "j8", "start_s": 0.66, "t": "12:33:51"}
+{"event": "info", "run": "j2", "info": "2 | 7957 | 21G | /usr/bin/time /usr/bin/ninja /usr/bin/cmake /usr/bin/g++ /usr/bin/ccache g++ (Debian 14.2.0-19) 14.2.0", "t": "12:33:51"}
+{"event": "info", "run": "j8", "info": "2 | 7957 | 21G | /usr/bin/time /usr/bin/ninja /usr/bin/cmake /usr/bin/g++ /usr/bin/ccache g++ (Debian 14.2.0-19) 14.2.0", "t": "12:33:52"}
+{"event": "version", "run": "j2", "v": "v2.0.1", "t": "12:34:06"}
+{"event": "clone", "run": "j2", "s": 14.4, "t": "12:34:06"}
+{"event": "version", "run": "j8", "v": "v2.0.1", "t": "12:34:07"}
+{"event": "clone", "run": "j8", "s": 14.9, "t": "12:34:07"}
+{"event": "progress", "run": "j2", "min": 5.0, "state": "[184/718] | 1796819941 6330 0  2", "t": "12:39:07"}
+{"event": "progress", "run": "j8", "min": 5.0, "state": "ERR Request timed out: This error is likely due to exceeding 'timeout' \u2014 the total time a long running request (like process or directory watch) can be active \u2014 or 'request_timeout'. You can modify these", "t": "12:39:07"}
+{"event": "progress", "run": "j2", "min": 10.0, "state": "[220/718] | 1796820242 5867 0  2", "t": "12:44:07"}
+{"event": "progress", "run": "j8", "min": 11.0, "state": "ERR Request timed out: This error is likely due to exceeding 'timeout' \u2014 the total time a long running request (like process or directory watch) can be active \u2014 or 'request_timeout'. You can modify these", "t": "12:45:07"}
+{"event": "progress", "run": "j2", "min": 15.0, "state": "[267/718] | 1796820543 6041 0  2", "t": "12:49:08"}
+{"event": "progress", "run": "j8", "min": 17.0, "state": "ERR Request timed out: This error is likely due to exceeding 'timeout' \u2014 the total time a long running request (like process or directory watch) can be active \u2014 or 'request_timeout'. You can modify these", "t": "12:51:07"}
+{"event": "progress", "run": "j2", "min": 20.0, "state": "[331/718] | 1796820844 6758 0  2", "t": "12:54:08"}
+{"event": "progress", "run": "j8", "min": 23.0, "state": "ERR Request timed out: This error is likely due to exceeding 'timeout' \u2014 the total time a long running request (like process or directory watch) can be active \u2014 or 'request_timeout'. You can modify these", "t": "12:57:07"}
+{"event": "progress", "run": "j2", "min": 25.0, "state": "[412/718] | 1796821145 7285 0  2", "t": "12:59:09"}
+{"event": "progress", "run": "j8", "min": 29.0, "state": "ERR Request timed out: This error is likely due to exceeding 'timeout' \u2014 the total time a long running request (like process or directory watch) can be active \u2014 or 'request_timeout'. You can modify these", "t": "13:03:07"}
+{"event": "progress", "run": "j2", "min": 30.1, "state": "[559/718] | 1796821445 6557 0  2", "t": "13:04:09"}
+{"event": "progress", "run": "j8", "min": 35.0, "state": "ERR Request timed out: This error is likely due to exceeding 'timeout' \u2014 the total time a long running request (like process or directory watch) can be active \u2014 or 'request_timeout'. You can modify these", "t": "13:09:07"}
+{"event": "progress", "run": "j2", "min": 35.1, "state": "[639/718] | 1796821746 6583 0  2", "t": "13:09:10"}
+{"event": "progress", "run": "j2", "min": 40.1, "state": "[688/718] | 1796822047 6419 0  2", "t": "13:14:10"}
+{"event": "progress", "run": "j8", "min": 41.0, "state": "ERR Request timed out: This error is likely due to exceeding 'timeout' \u2014 the total time a long running request (like process or directory watch) can be active \u2014 or 'request_timeout'. You can modify these", "t": "13:15:07"}
+{"event": "done", "run": "j2", "jobs": 2, "wall_min": 42.1, "detail": "0 | \tElapsed (wall clock) time (h:mm:ss or m:ss): 41:36.99 | \tMaximum resident set size (kbytes): 2489436 | \tExit status: 0 | [716/718] Linking CXX executable test/static_link_explicit_smoke | [717/718] Linking CXX executable test/unittest | [718/718] Building CXX object extension/json/json_functions/CMakeFiles/duckdb_json_functions.dir/ub_duckdb_json_functions.cpp.o | min_avail_mb 3533 max_swap_mb  max_psi_avg10 2 max_compilers  samples 496 | 0 | -rwxr-xr-x 1 user user 73080184 Dec  9 13:15 /home/user/duckdb/build/release/duckdb", "t": "13:16:11"}
+{"event": "killed", "run": "j2", "t": "13:16:11"}
+{"event": "progress", "run": "j8", "min": 47.0, "state": "ERR Request timed out: This error is likely due to exceeding 'timeout' \u2014 the total time a long running request (like process or directory watch) can be active \u2014 or 'request_timeout'. You can modify these", "t": "13:21:07"}
+{"event": "progress", "run": "j8", "min": 53.0, "state": "ERR Request timed out: This error is likely due to exceeding 'timeout' \u2014 the total time a long running request (like process or directory watch) can be active \u2014 or 'request_timeout'. You can modify these", "t": "13:27:07"}
+{"event": "progress", "run": "j8", "min": 59.0, "state": "ERR Request timed out: This error is likely due to exceeding 'timeout' \u2014 the total time a long running request (like process or directory watch) can be active \u2014 or 'request_timeout'. You can modify these", "t": "13:33:07"}
+{"event": "progress", "run": "j8", "min": 65.0, "state": "ERR Request timed out: This error is likely due to exceeding 'timeout' \u2014 the total time a long running request (like process or directory watch) can be active \u2014 or 'request_timeout'. You can modify these", "t": "13:39:07"}
+{"event": "progress", "run": "j8", "min": 71.0, "state": "ERR Request timed out: This error is likely due to exceeding 'timeout' \u2014 the total time a long running request (like process or directory watch) can be active \u2014 or 'request_timeout'. You can modify these", "t": "13:45:07"}
+{"event": "progress", "run": "j8", "min": 76.0, "state": "124 | 1796824203 7477 0  0", "t": "13:50:07"}
+{"event": "done", "run": "j8", "jobs": 8, "wall_min": 76.0, "detail": "124 | make: *** Waiting for unfinished jobs.... | make: *** wait: No child processes.  Stop. | ninja: build stopped: interrupted by user. | min_avail_mb 0 max_swap_mb  max_psi_avg10 8 max_compilers  samples 56 | 0 | ls: cannot access '/home/user/duckdb/build/release/duckdb': No such file or directory", "t": "13:50:08"}
+{"event": "killed", "run": "j8", "t": "13:50:08"}
+{"event": "end", "t": "13:50:08"}

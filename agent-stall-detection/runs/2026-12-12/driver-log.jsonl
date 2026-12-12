@@ -1,0 +1,34 @@
+{"event": "start", "t": "12:44:59"}
+{"event": "sandbox", "run": "j2", "id": "i5q2rh8txzjcbgaot4ajx", "t": "12:45:00"}
+{"event": "sandbox", "run": "j8", "id": "i1nus21se3r8vm2nab421", "t": "12:45:00"}
+{"event": "psi_file", "run": "j8", "out": "ls: cannot access '/proc/pressure': No such file or directory\n6.1.177+", "t": "12:45:00"}
+{"event": "psi_file", "run": "j2", "out": "ls: cannot access '/proc/pressure': No such file or directory\n6.1.177+", "t": "12:45:00"}
+{"event": "cloned", "run": "j2", "t": "12:45:11"}
+{"event": "cloned", "run": "j8", "t": "12:45:11"}
+{"event": "progress", "run": "j2", "min": 1.0, "state": "1797079567 7166 9840 2095 1081 4165 1783 13463  | [123/718]", "t": "12:46:11"}
+{"event": "progress", "run": "j8", "min": 1.0, "state": "1797079567 6229 9862 2253 959 4097 1788 13493  | [125/718]", "t": "12:46:12"}
+{"event": "progress", "run": "j2", "min": 2.0, "state": "1797079627 5191 20985 3011 1083 4165 1786 17603  | [160/718]", "t": "12:47:11"}
+{"event": "progress", "run": "j8", "min": 2.0, "state": "1797079627 3243 20927 3266 959 4097 1791 17624  | [160/718]", "t": "12:47:12"}
+{"event": "progress", "run": "j2", "min": 3.0, "state": "1797079687 5440 32446 3622 1083 4165 1786 18550  | [167/718]", "t": "12:48:12"}
+{"event": "progress", "run": "j8", "min": 3.0, "state": "1797079688 722 32183 4088 959 4097 1794 18448  | [166/718]", "t": "12:48:12"}
+{"event": "progress", "run": "j2", "min": 4.0, "state": "1797079748 6209 43939 4206 1084 4165 1787 19410  | [174/718]", "t": "12:49:12"}
+{"event": "progress", "run": "j8", "min": 4.5, "state": "1797079773 6 34515 7521 2121 4100 362799 18448  | [166/718]", "t": "12:49:41"}
+{"event": "progress", "run": "j2", "min": 5.0, "state": "1797079808 5966 55455 4767 1084 4165 1787 20460  | [184/718]", "t": "12:50:12"}
+{"event": "progress", "run": "j8", "min": 6.0, "state": "ERR Request timed out: This error is likely due to exceeding 'timeout' \u2014 the total t", "t": "12:51:11"}
+{"event": "progress", "run": "j2", "min": 6.0, "state": "1797079869 5825 67062 5244 1084 4165 1787 21302  | [190/718]", "t": "12:51:12"}
+{"event": "progress", "run": "j2", "min": 7.0, "state": "1797079929 6434 78750 5619 1085 4165 1788 21992  | [196/718]", "t": "12:52:12"}
+{"event": "progress", "run": "j8", "min": 7.5, "state": "ERR Request timed out: This error is likely due to exceeding 'timeout' \u2014 the total t", "t": "12:52:41"}
+{"event": "progress", "run": "j2", "min": 8.0, "state": "1797079989 6010 90348 6096 1085 4165 1789 23176  | [205/718]", "t": "12:53:12"}
+{"event": "progress", "run": "j8", "min": 9.0, "state": "ERR Request timed out: This error is likely due to exceeding 'timeout' \u2014 the total t", "t": "12:54:11"}
+{"event": "progress", "run": "j2", "min": 9.0, "state": "1797080050 4850 101991 6539 1085 4165 1789 23806  | [210/718]", "t": "12:54:12"}
+{"event": "progress", "run": "j2", "min": 10.0, "state": "1797080110 5648 113353 7245 1087 4165 1789 25151  | [221/718]", "t": "12:55:12"}
+{"event": "progress", "run": "j8", "min": 10.5, "state": "ERR Request timed out: This error is likely due to exceeding 'timeout' \u2014 the total t", "t": "12:55:41"}
+{"event": "progress", "run": "j2", "min": 11.0, "state": "1797080171 6536 124915 7761 1087 4165 1789 26589  | [233/718]", "t": "12:56:12"}
+{"event": "progress", "run": "j8", "min": 12.0, "state": "ERR Request timed out: This error is likely due to exceeding 'timeout' \u2014 the total t", "t": "12:57:11"}
+{"event": "progress", "run": "j2", "min": 12.0, "state": "1797080231 6708 136612 8145 1087 4165 1789 27176  | [238/718]", "t": "12:57:12"}
+{"event": "done", "run": "j2", "mon_lines": 144, "t": "12:57:15"}
+{"event": "killed", "run": "j2", "t": "12:57:16"}
+{"event": "progress", "run": "j8", "min": 13.5, "state": "ERR Request timed out: This error is likely due to exceeding 'timeout' \u2014 the total t", "t": "12:58:41"}
+{"event": "done", "run": "j8", "mon_lines": 44, "t": "12:59:12"}
+{"event": "killed", "run": "j8", "t": "12:59:12"}
+{"event": "end", "t": "12:59:12"}
