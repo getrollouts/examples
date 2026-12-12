@@ -43,7 +43,7 @@ runs/2026-12-12/          run 2 raw logs
 
 `sampler-*.txt`, run 2: `unix_time mem_available_mb cpu_user cpu_system cpu_iowait cpu_idle pgmajfault build_log_bytes`. CPU values are cumulative jiffies (100 per second per core), `pgmajfault` is cumulative. Take differences between lines.
 
-For run 2 there is no `sampler-j8.txt`: the sampler file lived in the stalled VM and could not be read back. The last j8 samples up to minute 4.5 are included in the `progress` events of `driver-log.jsonl`.
+For run 2, `sampler-j8.txt` was read back from the VM after the 12 minutes (`mon_lines: 44` in `driver-log.jsonl`). The outside checks timed out from minute 6 on, but the sampler inside kept running at low frequency: after the first minutes the gaps between its 5 s samples grow to roughly two minutes, with MemAvailable near 0 MB and major page faults rising steeply.
 
 ## What is not measured here
 
