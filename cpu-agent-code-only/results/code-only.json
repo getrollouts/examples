@@ -1,0 +1,94 @@
+{
+ "variant": "code-only",
+ "wall_s": 166.1,
+ "results": [
+  {
+   "q": 1,
+   "ok": true,
+   "answer": "DE",
+   "ref": "DE",
+   "s": 58.8,
+   "steps": 1,
+   "in_tok": 2227,
+   "out_tok": 89,
+   "err": null
+  },
+  {
+   "q": 2,
+   "ok": true,
+   "answer": "80074",
+   "ref": "80074",
+   "s": 9.6,
+   "steps": 1,
+   "in_tok": 2220,
+   "out_tok": 54,
+   "err": null
+  },
+  {
+   "q": 3,
+   "ok": true,
+   "answer": "7",
+   "ref": "7",
+   "s": 14.6,
+   "steps": 1,
+   "in_tok": 2231,
+   "out_tok": 93,
+   "err": null
+  },
+  {
+   "q": 4,
+   "ok": true,
+   "answer": "102.35",
+   "ref": "102.35",
+   "s": 11.2,
+   "steps": 1,
+   "in_tok": 2226,
+   "out_tok": 67,
+   "err": null
+  },
+  {
+   "q": 5,
+   "ok": true,
+   "answer": "games",
+   "ref": "games",
+   "s": 15.6,
+   "steps": 1,
+   "in_tok": 2221,
+   "out_tok": 103,
+   "err": null
+  },
+  {
+   "q": 6,
+   "ok": true,
+   "answer": "153",
+   "ref": "153",
+   "s": 14.3,
+   "steps": 1,
+   "in_tok": 2227,
+   "out_tok": 92,
+   "err": null
+  },
+  {
+   "q": 7,
+   "ok": true,
+   "answer": "20.0",
+   "ref": "20.0",
+   "s": 14.2,
+   "steps": 1,
+   "in_tok": 2226,
+   "out_tok": 90,
+   "err": null
+  },
+  {
+   "q": 8,
+   "ok": true,
+   "answer": "268375.04",
+   "ref": "268375.04",
+   "s": 12.6,
+   "steps": 1,
+   "in_tok": 2228,
+   "out_tok": 77,
+   "err": null
+  }
+ ]
+}
