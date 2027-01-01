@@ -41,6 +41,7 @@ Without a model key they still check the sandbox part and skip the agent.
 | [13_crewai.py](13_crewai.py) | CrewAI with the E2B sandbox tools for shell, Python and files |
 | [cpu-agent-code-only/](cpu-agent-code-only) | A model on the sandbox CPU: one prompt line cut output tokens by 47%, still 8 of 8 correct |
 | [eval-local-judge/](eval-local-judge) | 500 eval rollouts with a local judge model; every false pass of the judge was a truncated answer |
+| [browser-agent-tabs/](browser-agent-tabs) | Headless Chromium with 1 to 40 tabs on 2, 4 and 8 vCPU; one tab at a time vs tabs kept open |
 | [typescript/](typescript) | The same from TypeScript: code interpreter, commands, parallel sandboxes |
 
 Run any of them with `python 01_code_interpreter.py`. Trial accounts allow 5 sandboxes at a time, so
